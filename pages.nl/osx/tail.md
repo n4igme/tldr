@@ -20,10 +20,10 @@
 
 `tail -f {{pad/naar/bestand}}`
 
-- Blijf het bestand lezen tot `<Ctrl c>`, ook als het bestand niet toegangelijk is:
+- Blijf het bestand lezen tot `<Ctrl c>`, ook als het bestand niet toegankelijk is:
 
 `tail -F {{pad/naar/bestand}}`
 
-- Toon de laatste `aantal` regels in een bestand en ververs iedere `seconden` seconden:
+- Toon een heel bestand in omgekeerde volgorde, laatste regel eerst:
 
-`tail -n {{aantal}} -s {{seconden}} -f {{pad/naar/bestand}}`
+`tail -r {{pad/naar/bestand}}`

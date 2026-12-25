@@ -11,19 +11,19 @@
 
 `git show {{commit|tag|branch}}`
 
-- Show only the list of added, renamed, or deleted files:
+- Show a summary of changes in a specific commit:
 
 `git show --summary {{commit}}`
 
-- Show information about the 3rd commit from the `HEAD` of a branch:
+- Ignore whitespace when comparing lines:
 
-`git show {{branch}}~{{3}}`
+`git show {{[-w|--ignore-all-space]}}`
 
 - Show a commit's message in a single line, suppressing the diff output:
 
 `git show --oneline {{[-s|--no-patch]}} {{commit}}`
 
-- Show only statistics (added/removed characters) about the changed files:
+- Show diff statistics for changed files (such as lines added and removed):
 
 `git show --stat {{commit}}`
 

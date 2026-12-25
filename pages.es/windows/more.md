@@ -21,12 +21,12 @@
 
 - Muestra la salida comenzando en la línea 5:
 
-`more {{ruta\al\archivo}} +{{5}}`
+`more {{ruta\al\archivo}} +5`
 
 - Habilita el modo interactivo extendido (consulta la ayuda para su uso):
 
 `more {{ruta\al\archivo}} /e`
 
-- Muestra ayuda:
+- Muestra la ayuda:
 
 `more /?`

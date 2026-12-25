@@ -14,7 +14,7 @@
 
 - Añade un paquete con un requisito de versión:
 
-`uv add {{paquete>=1.2.3}}`
+`uv add "{{paquete>=1.2.3}}"`
 
 - Añade paquetes a un grupo de dependencia opcional, que se incluirá cuando se publique:
 
@@ -30,7 +30,7 @@
 
 - Añade paquete como editable:
 
-`uv add --editable {{ruta/a/paquete/}}`
+`uv add --editable {{ruta/a/paquete}}/`
 
 - Habilita un extra al instalar el paquete, se puede proporcionar varias veces:
 

@@ -5,13 +5,13 @@
 
 - Tüm ses çıktı ve girdi portlarını sırala:
 
-`pw-link --output --input'`
+`pw-link --output --input`
 
 - Çıktı ve girdi portları arasında bir bağlantı yarat:
 
 `pw-link {{çıktı_port_ismi}} {{girdi_port_ismi}}`
 
-- Disconnect two ports:
+- İki portun bağlantısını kesin:
 
 `pw-link {{[-d|--disconnect]}} {{çıktı_port_ismi}} {{girdi_port_ismi}}`
 

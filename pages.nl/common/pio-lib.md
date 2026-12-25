@@ -1,13 +1,13 @@
 # pio lib
 
 > Beheer PlatformIO bibliotheken.
-> Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/lib/>.
+> Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/pkg/index.html>.
 
 - Toon geïnstalleerde bibliotheken:
 
 `pio lib list`
 
-- Toon ingebouwde bibliotheken gebaseerd op geïnstalleerde ontwikkelplatformen en hun geraamtes:
+- Toon ingebouwde bibliotheken gebaseerd op geïnstalleerde ontwikkelplatformen en hun frameworks:
 
 `pio lib builtin`
 

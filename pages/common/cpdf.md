@@ -1,7 +1,7 @@
 # cpdf
 
 > Manipulate PDF files.
-> More information: <https://www.coherentpdf.com/cpdfmanual/cpdfmanual.html>.
+> More information: <https://www.coherentpdf.com/cpdfmanual/>.
 
 - Select pages 1, 2, 3, and 6 from a source document and write those to a destination document:
 
@@ -15,7 +15,7 @@
 
 `cpdf -list-bookmarks {{path/to/document.pdf}}`
 
-- Split a document into ten-page chunks, writing them to `chunk001.pdf`, `chunk002.pdf`, etc:
+- Split a document into ten-page chunks, writing them to `chunk001.pdf`, `chunk002.pdf`, etc.:
 
 `cpdf -split {{path/to/document.pdf}} -o {{path/to/chunk%%%.pdf}} -chunk {{10}}`
 

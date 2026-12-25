@@ -1,9 +1,9 @@
 # choco install
 
-> Installeer een of meerdere pakketen met Chocolatey.
+> Installeer een of meerdere pakketten met Chocolatey.
 > Meer informatie: <https://docs.chocolatey.org/en-us/choco/commands/install/>.
 
-- Installeer een of meerdere spatie-gescheiden pakketten:
+- Installeer een of meerdere pakketten:
 
 `choco install {{pakket1 pakket2 ...}}`
 
@@ -19,15 +19,15 @@
 
 `choco install {{pakket}} --version {{versie}}`
 
-- Sta het toe om meerdere versies van een pakket te installeren:
+- Installeer geforceerd een pakket opnieuw:
 
-`choco install {{pakket}} --allow-multiple`
+`choco install {{pakket}} {{[-f|--force]}}`
 
 - Bevestig alle prompts automatisch:
 
 `choco install {{pakket}} {{[-y|--yes]}}`
 
-- Specificieer een aangepaste bron om pakketten van te ontvangen:
+- Specificeer een aangepaste bron om pakketten van te ontvangen:
 
 `choco install {{pakket}} {{[-s|--source]}} {{source_url|alias}}`
 

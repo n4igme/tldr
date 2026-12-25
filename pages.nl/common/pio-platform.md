@@ -1,7 +1,7 @@
 # pio platform
 
 > Beheer PlatformIO ontwikkelplatformen.
-> Meer informatie: <https://docs.platformio.org/en/latest/core/userguide/platforms/>.
+> Meer informatie: <https://docs.platformio.org/en/latest/platforms/index.html>.
 
 - Toon alle geïnstalleerde ontwikkelplatformen:
 
@@ -27,6 +27,6 @@
 
 `pio platform uninstall {{platform}}`
 
-- Toon alle ondersteunde geraamtes:
+- Toon alle ondersteunde frameworks:
 
 `pio platform frameworks`

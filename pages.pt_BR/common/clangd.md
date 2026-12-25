@@ -2,9 +2,9 @@
 
 > Servidor de linguagem que fornece recursos semelhantes aos de IDE aos editores.
 > Deve ser usado por meio de um plugin do editor em vez de ser invocado diretamente.
-> Mais informações: <https://manpages.ubuntu.com/manpages/man1/clangd.1>.
+> Mais informações: <https://manned.org/clangd-22>.
 
-- Exibe as opções disponíveis:
+- Mostra ajuda:
 
 `clangd --help`
 
@@ -12,6 +12,6 @@
 
 `clangd --help-list`
 
-- Exibe a versão:
+- Mostra versão:
 
 `clangd --version`

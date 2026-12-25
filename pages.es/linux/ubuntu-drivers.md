@@ -1,7 +1,7 @@
 # ubuntu-drivers
 
 > Instala controladores en Ubuntu.
-> Más información: <https://documentation.ubuntu.com/server/how-to/graphics/install-nvidia-drivers/index.html>.
+> Más información: <https://ubuntu.com/server/docs/how-to/graphics/install-nvidia-drivers/>.
 
 - Lista los controladores disponibles para el equipo actual:
 
@@ -10,3 +10,7 @@
 - Instala los controladores para el equipo detectado:
 
 `sudo ubuntu-drivers install`
+
+- Muestra la ayuda:
+
+`ubuntu-drivers`

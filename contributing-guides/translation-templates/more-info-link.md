@@ -20,6 +20,7 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 [fa](#fa) •
 [fi](#fi) •
 [fr](#fr) •
+[he](#he) •
 [hi](#hi) •
 [id](#id) •
 [it](#it) •
@@ -39,11 +40,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 [si](#si) •
 [sr](#sr) •
 [sv](#sv) •
+[sw](#sw) •
 [ta](#ta) •
 [th](#th) •
 [tr](#tr) •
 [uk](#uk) •
+[ur](#ur) •
 [uz](#uz) •
+[vi](#vi) •
 [zh](#zh) •
 [zh_TW](#zh_tw)
 
@@ -157,6 +161,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ```markdown
 > Plus d'informations : <https://example.com>.
+```
+
+---
+
+### he
+
+```markdown
+> למידע נוסף: <https://example.com>.
 ```
 
 ---
@@ -313,6 +325,14 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ---
 
+### sw
+
+```markdown
+> Maelezo zaidi: <https://example.com>.
+```
+
+---
+
 ### ta
 
 ```markdown
@@ -345,10 +365,26 @@ The templates can be changed when necessary, but if so, it needs to be updated h
 
 ---
 
+### ur
+
+```markdown
+> مزید معلومات: <https://example.com>.
+```
+
+---
+
 ### uz
 
 ```markdown
 > Ko'proq malumot: <https://example.com>.
+```
+
+---
+
+### vi
+
+```markdown
+> Thông tin thêm: <https://example.com>.
 ```
 
 ---
